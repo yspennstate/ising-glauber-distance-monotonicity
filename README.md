@@ -1,5 +1,7 @@
 # The pairwise distance of Ising Glauber dynamics is not monotone in the couplings
 
+The paper: [main.pdf](paper/main.pdf)
+
 Paper and code. On the path 0-1-2-3 with couplings (2, x, 4), raising x from 1 to 2 lowers the pairwise total
 variation distance of the discrete-time heat-bath chain at every time t from 7 to 699, and raises it at t = 700.
 This answers the second part of Question 2 of Levin and Peres, Markov Chains and Mixing Times (2nd ed., Section 26.1), the one for the pairwise distance, in the negative.
