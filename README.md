@@ -1,5 +1,7 @@
 # The pairwise distance of Ising Glauber dynamics is not monotone in the couplings
 
+Zenodo: [doi:10.5281/zenodo.24707952](https://doi.org/10.5281/zenodo.24707952) (all versions).
+
 The paper: [main.pdf](paper/main.pdf)
 
 Paper and code. On the path 0-1-2-3 with couplings (2, x, 4), raising x from 1 to 2 lowers the pairwise total
